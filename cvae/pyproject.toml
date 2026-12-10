@@ -1,24 +1,25 @@
-[build-system]
-requires = ["setuptools>=68"]
-build-backend = "setuptools.build_meta"
-
 [project]
-name = "vsmc-domain-cvae"
-version = "0.2.0"
-description = "Domain-adversarial conditional VAE integration for VSMC proteomics"
+name = "ek-vsmc"
+version = "0.1.0"
+description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.10"
+authors = [
+    { name = "Ankit Sinha", email = "sinha.ankit@gmail.com" }
+]
+requires-python = ">=3.13"
 dependencies = [
-  "numpy>=1.24",
-  "pandas>=2.0",
-  "scipy>=1.10",
-  "torch>=2.0",
+    "h5py>=3.16.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "openpyxl>=3.1.5",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.9.1",
+    "torch>=2.15.0",
 ]
 
 [project.scripts]
-vsmc-domain-cvae = "vsmc_domain_cvae.cli:main"
+ek-vsmc = "ek_vsmc:main"
 
-
-[tool.setuptools.packages.find]
-where = ["."]
-include = ["vsmc_domain_cvae*"]
+[build-system]
+requires = ["uv_build>=0.13.12,<0.14.0"]
+build-backend = "uv_build"
