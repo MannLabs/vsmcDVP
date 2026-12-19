@@ -2,7 +2,9 @@
 
 Elena Kratz, Lars Maegdefessel, and Matthias Mann · [bioRxiv preprint](https://www.biorxiv.org/content/10.64898/2026.07.17.738909v1)
 
-This repository contains the code for the analysis of vascular smooth muscle cell (VSMC) neighborhoods in human carotid plaques by Deep Visual Proteomics.
+Vascular smooth muscle cells (VSMCs) contribute to atherosclerosis through phenotypic switching, yet their spatial organization and protein signatures within plaques remain poorly characterized. Here, we applied Deep Visual Proteomics (DVP) to dissect more than 500 ACTA2+ neighborhoods across 24 human carotid plaques and profile VSMC plasticity in disease. To interpret these tissue proteomes, we built a reference atlas of primary VSMCs driven toward five phenotypes by TGF-β, PDGF-BB, osteogenic stimuli, IL-1β, or cholesterol, quantifying over 10,000 protein groups across the cellular proteome and secretome. We mapped these reference phenotypes onto the tissue proteomes with a random forest that returns phenotype probabilities for each neighborhood. This revealed spatially distinct phenotype distributions and a non-significant trend toward lower contractile probability in unstable plaques. Knockdown of four candidates (TNC, TNFAIP2, AEBP1, PLK1) modulated the corresponding phenotypic programs. Our approach functionally annotates spatial proteomes and nominates candidate proteins of VSMC plasticity in carotid artery disease.
+
+This repository contains the code for the analysis of ACTA2+ neighborhoods in human carotid plaques by Deep Visual Proteomics.
 
 | Component | Purpose |
 | --- | --- |
@@ -53,7 +55,7 @@ The phenotype mapping uses its own package versions, see below.
 
 ## Neighborhood clustering
 
-The [Streamlit app](cellNeighbourhoods/st_spatialvsmc.py) groups ACTA2+ shapes into neighborhoods around manually placed centroids. The centroids used in the study are provided in [centroids_all_plaques.csv](cellNeighbourhoods/centroids/centroids_all_plaques.csv). The table lists 548 neighborhoods, of which 545 were acquired (column `acquired`).
+The [Streamlit app](cellNeighbourhoods/st_spatialvsmc.py) groups ACTA2+ shapes into neighborhoods around manually placed centroids. The centroids used in the study are provided in [centroids_all_plaques.csv](cellNeighbourhoods/centroids/centroids_all_plaques.csv).
 
 ```bash
 streamlit run cellNeighbourhoods/st_spatialvsmc.py
