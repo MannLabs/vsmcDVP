@@ -1,0 +1,536 @@
+Sample_ID	Plaque_ID	Stability	Subregion
+EK1_Niche1	1	unstable	media
+EK1_Niche2	1	unstable	fibrous cap
+EK1_Niche3	1	unstable	media
+EK1_Niche4	1	unstable	fibrous cap
+EK1_Niche5	1	unstable	transition
+EK1_Niche6	1	unstable	media
+EK1_Niche7	1	unstable	media
+EK1_Niche8	1	unstable	transition
+EK1_Niche9	1	unstable	transition
+EK1_Niche10	1	unstable	transition
+EK1_Niche11	1	unstable	media
+EK1_Niche12	1	unstable	media
+EK1_Niche13	1	unstable	media
+EK1_Niche14	1	unstable	media
+EK1_Niche15	1	unstable	media
+EK1_Niche16	1	unstable	fibrous cap
+EK1_Niche17	1	unstable	media
+EK1_Niche18	1	unstable	media
+EK1_Niche19	1	unstable	media
+EK1_Niche20	1	unstable	transition
+EK1_Niche21	1	unstable	media
+EK1_Niche22	1	unstable	media
+EK1_Niche23	1	unstable	media
+EK1_Niche24	1	unstable	media
+EK1_Niche25	1	unstable	media
+EK1_Niche26	1	unstable	fibrous cap
+EK1_Niche27	1	unstable	media
+EK1_Niche28	1	unstable	transition
+EK2_Niche1	2	unstable	fibrous cap
+EK2_Niche2	2	unstable	necrotic core
+EK2_Niche3	2	unstable	transition
+EK2_Niche4	2	unstable	media
+EK2_Niche5	2	unstable	necrotic core
+EK2_Niche6	2	unstable	media
+EK2_Niche7	2	unstable	media
+EK2_Niche8	2	unstable	media
+EK2_Niche9	2	unstable	fibrous cap
+EK2_Niche10	2	unstable	media
+EK2_Niche11	2	unstable	fibrous cap
+EK2_Niche12	2	unstable	media
+EK2_Niche13	2	unstable	necrotic core
+EK2_Niche14	2	unstable	media
+EK2_Niche15	2	unstable	necrotic core
+EK2_Niche16	2	unstable	transition
+EK2_Niche17	2	unstable	media
+EK2_Niche18	2	unstable	necrotic core
+EK2_Niche19	2	unstable	media
+EK2_Niche20	2	unstable	media
+EK2_Niche21	2	unstable	fibrous cap
+EK3_Niche1	3	unstable	necrotic core
+EK3_Niche2	3	unstable	media
+EK3_Niche3	3	unstable	necrotic core
+EK3_Niche4	3	unstable	fibrous cap
+EK3_Niche5	3	unstable	necrotic core
+EK3_Niche6	3	unstable	media
+EK3_Niche7	3	unstable	necrotic core
+EK3_Niche8	3	unstable	media
+EK3_Niche9	3	unstable	necrotic core
+EK3_Niche10	3	unstable	fibrous cap
+EK3_Niche11	3	unstable	fibrous cap
+EK3_Niche12	3	unstable	transition
+EK3_Niche13	3	unstable	fibrous cap
+EK3_Niche14	3	unstable	necrotic core
+EK3_Niche15	3	unstable	necrotic core
+EK3_Niche16	3	unstable	necrotic core
+EK3_Niche17	3	unstable	necrotic core
+EK4_Niche1	4	unstable	fibrous cap
+EK4_Niche2	4	unstable	fibrous cap
+EK4_Niche3	4	unstable	media
+EK4_Niche4	4	unstable	transition
+EK4_Niche5	4	unstable	transition
+EK4_Niche6	4	unstable	media
+EK4_Niche7	4	unstable	transition
+EK4_Niche8	4	unstable	media
+EK4_Niche9	4	unstable	fibrous cap
+EK4_Niche10	4	unstable	media
+EK4_Niche11	4	unstable	fibrous cap
+EK4_Niche12	4	unstable	media
+EK4_Niche13	4	unstable	media
+EK4_Niche14	4	unstable	media
+EK4_Niche15	4	unstable	transition
+EK4_Niche16	4	unstable	transition
+EK4_Niche17	4	unstable	media
+EK4_Niche18	4	unstable	media
+EK4_Niche19	4	unstable	transition
+EK4_Niche20	4	unstable	fibrous cap
+EK5_Niche1	5	stable	media
+EK5_Niche2	5	stable	transition
+EK5_Niche3	5	stable	media
+EK5_Niche4	5	stable	media
+EK5_Niche5	5	stable	transition
+EK5_Niche6	5	stable	transition
+EK5_Niche7	5	stable	transition
+EK5_Niche8	5	stable	fibrous cap
+EK5_Niche9	5	stable	media
+EK5_Niche10	5	stable	fibrous cap
+EK5_Niche11	5	stable	transition
+EK5_Niche12	5	stable	transition
+EK5_Niche13	5	stable	transition
+EK6_Niche1	6	unstable	fibrous cap
+EK6_Niche2	6	unstable	transition
+EK6_Niche3	6	unstable	media
+EK6_Niche4	6	unstable	fibrous cap
+EK6_Niche5	6	unstable	media
+EK6_Niche6	6	unstable	media
+EK6_Niche7	6	unstable	media
+EK6_Niche8	6	unstable	media
+EK6_Niche9	6	unstable	fibrous cap
+EK6_Niche10	6	unstable	transition
+EK6_Niche11	6	unstable	media
+EK6_Niche12	6	unstable	media
+EK6_Niche13	6	unstable	necrotic core
+EK6_Niche14	6	unstable	media
+EK6_Niche15	6	unstable	fibrous cap
+EK6_Niche16	6	unstable	media
+EK6_Niche17	6	unstable	media
+EK7_Niche1	7	stable	necrotic core
+EK7_Niche2	7	stable	fibrous cap
+EK7_Niche3	7	stable	media
+EK7_Niche4	7	stable	media
+EK7_Niche5	7	stable	media
+EK7_Niche6	7	stable	media
+EK7_Niche7	7	stable	media
+EK7_Niche8	7	stable	transition
+EK7_Niche9	7	stable	fibrous cap
+EK7_Niche11	7	stable	necrotic core
+EK7_Niche12	7	stable	transition
+EK7_Niche13	7	stable	necrotic core
+EK7_repeat_Niche14	7	stable	fibrous cap
+EK7_Niche15	7	stable	necrotic core
+EK7_Niche16	7	stable	transition
+EK7_Niche17	7	stable	necrotic core
+EK7_Niche18	7	stable	necrotic core
+EK7_Niche19	7	stable	media
+EK7_Niche20	7	stable	necrotic core
+EK8_Niche1	8	stable	media
+EK8_Niche2	8	stable	necrotic core
+EK8_Niche3	8	stable	necrotic core
+EK8_Niche4	8	stable	media
+EK8_Niche5	8	stable	media
+EK8_Niche6	8	stable	fibrous cap
+EK8_Niche7	8	stable	necrotic core
+EK8_Niche8	8	stable	media
+EK8_Niche9	8	stable	media
+EK8_Niche10	8	stable	fibrous cap
+EK8_Niche11	8	stable	necrotic core
+EK8_Niche12	8	stable	media
+EK8_Niche13	8	stable	necrotic core
+EK8_Niche14	8	stable	fibrous cap
+EK8_Niche15	8	stable	necrotic core
+EK8_Niche16	8	stable	necrotic core
+EK8_Niche17	8	stable	necrotic core
+EK8_Niche18	8	stable	media
+EK8_Niche19	8	stable	media
+EK8_Niche20	8	stable	transition
+EK8_Niche21	8	stable	media
+EK8_Niche22	8	stable	necrotic core
+EK8_Niche23	8	stable	necrotic core
+EK8_Niche24	8	stable	media
+EK9_Niche1	9	unstable	media
+EK9_Niche2	9	unstable	transition
+EK9_Niche3	9	unstable	fibrous cap
+EK9_Niche4	9	unstable	fibrous cap
+EK9_Niche5	9	unstable	media
+EK9_Niche6	9	unstable	fibrous cap
+EK9_Niche7	9	unstable	media
+EK9_Niche8	9	unstable	fibrous cap
+EK9_Niche9	9	unstable	transition
+EK9_Niche10	9	unstable	necrotic core
+EK9_Niche11	9	unstable	necrotic core
+EK9_Niche12	9	unstable	media
+EK9_Niche13	9	unstable	fibrous cap
+EK9_Niche14	9	unstable	fibrous cap
+EK9_Niche15	9	unstable	necrotic core
+EK9_Niche16	9	unstable	transition
+EK9_Niche17	9	unstable	fibrous cap
+EK9_Niche18	9	unstable	necrotic core
+EK9_Niche19	9	unstable	fibrous cap
+EK9_Niche20	9	unstable	fibrous cap
+EK9_Niche21	9	unstable	necrotic core
+EK9_Niche22	9	unstable	media
+EK9_Niche23	9	unstable	media
+EK9_Niche24	9	unstable	media
+EK9_Niche25	9	unstable	media
+EK10_Niche1	10	unstable	transition
+EK10_Niche2	10	unstable	necrotic core
+EK10_Niche3	10	unstable	media
+EK10_Niche4	10	unstable	necrotic core
+EK10_Niche5	10	unstable	fibrous cap
+EK10_Niche6	10	unstable	media
+EK10_Niche7	10	unstable	transition
+EK10_Niche8	10	unstable	transition
+EK10_Niche9	10	unstable	transition
+EK10_Niche10	10	unstable	media
+EK10_Niche11	10	unstable	transition
+EK10_Niche12	10	unstable	media
+EK10_Niche13	10	unstable	fibrous cap
+EK10_Niche14	10	unstable	transition
+EK10_Niche15	10	unstable	media
+EK10_Niche16	10	unstable	fibrous cap
+EK10_Niche17	10	unstable	media
+EK10_Niche18	10	unstable	transition
+EK10_Niche19	10	unstable	media
+EK10_Niche20	10	unstable	transition
+EK10_Niche21	10	unstable	transition
+EK11_Niche2	11	unstable	transition
+EK11_Niche3	11	unstable	media
+EK11_Niche4	11	unstable	media
+EK11_Niche5	11	unstable	transition
+EK11_Niche6	11	unstable	media
+EK11_Niche7	11	unstable	media
+EK11_Niche8	11	unstable	media
+EK11_Niche10	11	unstable	media
+EK11_Niche11	11	unstable	transition
+EK11_Niche12	11	unstable	media
+EK11_Niche13	11	unstable	media
+EK11_Niche14	11	unstable	media
+EK11_Niche15	11	unstable	media
+EK11_Niche16	11	unstable	transition
+EK11_Niche17	11	unstable	media
+EK11_Niche18	11	unstable	media
+EK11_Niche19	11	unstable	transition
+EK11_Niche20	11	unstable	transition
+EK11_Niche21	11	unstable	media
+EK12_Niche1	12	stable	media
+EK12_Niche2	12	stable	media
+EK12_Niche3	12	stable	transition
+EK12_Niche4	12	stable	media
+EK12_Niche5	12	stable	fibrous cap
+EK12_Niche6	12	stable	media
+EK12_Niche7	12	stable	media
+EK12_Niche8	12	stable	media
+EK12_Niche9	12	stable	media
+EK12_Niche10	12	stable	media
+EK12_Niche11	12	stable	necrotic core
+EK12_Niche12	12	stable	fibrous cap
+EK12_Niche13	12	stable	fibrous cap
+EK12_Niche14	12	stable	media
+EK12_Niche15	12	stable	transition
+EK12_Niche16	12	stable	fibrous cap
+EK12_Niche17	12	stable	media
+EK12_Niche18	12	stable	fibrous cap
+EK12_Niche19	12	stable	fibrous cap
+EK12_Niche20	12	stable	media
+EK12_Niche21	12	stable	fibrous cap
+EK12_Niche22	12	stable	transition
+EK12_Niche23	12	stable	media
+EK12_Niche24	12	stable	media
+EK12_Niche25	12	stable	media
+EK12_Niche26	12	stable	transition
+EK12_Niche27	12	stable	media
+EK12_Niche28	12	stable	transition
+EK13_Niche1	13	stable	media
+EK13_Niche2	13	stable	fibrous cap
+EK13_Niche3	13	stable	media
+EK13_Niche4	13	stable	fibrous cap
+EK13_Niche5	13	stable	fibrous cap
+EK13_Niche6	13	stable	media
+EK13_Niche9	13	stable	media
+EK13_Niche10	13	stable	media
+EK13_Niche11	13	stable	media
+EK13_Niche13	13	stable	fibrous cap
+EK13_Niche15	13	stable	fibrous cap
+EK13_Niche17	13	stable	media
+EK14_Niche1	14	stable	transition
+EK14_Niche2	14	stable	media
+EK14_Niche3	14	stable	fibrous cap
+EK14_Niche4	14	stable	transition
+EK14_Niche5	14	stable	media
+EK14_Niche6	14	stable	fibrous cap
+EK14_Niche7	14	stable	necrotic core
+EK14_Niche8	14	stable	media
+EK14_Niche9	14	stable	transition
+EK14_Niche10	14	stable	media
+EK14_Niche11	14	stable	fibrous cap
+EK14_Niche12	14	stable	fibrous cap
+EK14_Niche13	14	stable	fibrous cap
+EK14_Niche14	14	stable	media
+EK14_Niche15	14	stable	transition
+EK14_Niche16	14	stable	transition
+EK14_Niche17	14	stable	fibrous cap
+EK14_Niche18	14	stable	transition
+EK14_Niche19	14	stable	fibrous cap
+EK14_Niche20	14	stable	media
+EK14_Niche21	14	stable	media
+EK14_Niche22	14	stable	media
+EK14_Niche23	14	stable	transition
+EK14_Niche24	14	stable	transition
+EK14_Niche25	14	stable	transition
+EK15_Niche2	15	stable	necrotic core
+EK15_Niche3	15	stable	fibrous cap
+EK15_Niche4	15	stable	media
+EK15_Niche5	15	stable	media
+EK15_Niche6	15	stable	transition
+EK15_Niche7	15	stable	media
+EK15_Niche8	15	stable	media
+EK15_Niche9	15	stable	media
+EK15_Niche10	15	stable	media
+EK15_Niche11	15	stable	fibrous cap
+EK15_Niche12	15	stable	media
+EK15_Niche13	15	stable	media
+EK15_Niche14	15	stable	fibrous cap
+EK15_Niche15	15	stable	media
+EK15_Niche16	15	stable	transition
+EK15_Niche17	15	stable	media
+EK15_Niche18	15	stable	media
+EK15_Niche19	15	stable	media
+EK15_Niche20	15	stable	media
+EK15_Niche21	15	stable	transition
+EK15_Niche22	15	stable	media
+EK15_Niche23	15	stable	transition
+EK15_Niche24	15	stable	necrotic core
+EK15_Niche25	15	stable	fibrous cap
+EK15_Niche26	15	stable	media
+EK16_Niche1	16	unstable	transition
+EK16_Niche2	16	unstable	fibrous cap
+EK16_Niche3	16	unstable	necrotic core
+EK16_Niche4	16	unstable	transition
+EK16_Niche5	16	unstable	necrotic core
+EK16_Niche6	16	unstable	media
+EK16_Niche7	16	unstable	transition
+EK16_Niche8	16	unstable	transition
+EK16_Niche9	16	unstable	necrotic core
+EK16_Niche10	16	unstable	necrotic core
+EK16_Niche11	16	unstable	transition
+EK16_Niche12	16	unstable	transition
+EK16_Niche13	16	unstable	fibrous cap
+EK16_Niche14	16	unstable	media
+EK16_Niche15	16	unstable	necrotic core
+EK16_Niche16	16	unstable	media
+EK16_Niche17	16	unstable	necrotic core
+EK16_Niche18	16	unstable	necrotic core
+EK16_Niche19	16	unstable	necrotic core
+EK16_Niche20	16	unstable	transition
+EK16_Niche21	16	unstable	media
+EK16_Niche22	16	unstable	transition
+EK17_Niche1	17	unstable	necrotic core
+EK17_Niche2	17	unstable	transition
+EK17_Niche3	17	unstable	media
+EK17_Niche4	17	unstable	necrotic core
+EK17_Niche5	17	unstable	media
+EK17_Niche7	17	unstable	necrotic core
+EK17_Niche8	17	unstable	transition
+EK17_Niche9	17	unstable	transition
+EK17_Niche10	17	unstable	media
+EK17_Niche11	17	unstable	transition
+EK17_Niche12	17	unstable	media
+EK17_Niche13	17	unstable	necrotic core
+EK17_Niche14	17	unstable	transition
+EK17_Niche15	17	unstable	necrotic core
+EK17_Niche16	17	unstable	transition
+EK17_Niche17	17	unstable	media
+EK17_Niche18	17	unstable	fibrous cap
+EK17_Niche19	17	unstable	fibrous cap
+EK17_Niche20	17	unstable	necrotic core
+EK17_Niche21	17	unstable	fibrous cap
+EK17_Niche22	17	unstable	fibrous cap
+EK17_Niche23	17	unstable	transition
+EK17_Niche24	17	unstable	media
+EK17_Niche25	17	unstable	media
+EK17_Niche26	17	unstable	media
+EK18_Niche1	18	stable	media
+EK18_Niche2	18	stable	fibrous cap
+EK18_Niche3	18	stable	media
+EK18_Niche4	18	stable	necrotic core
+EK18_Niche5	18	stable	fibrous cap
+EK18_Niche6	18	stable	necrotic core
+EK18_Niche7	18	stable	media
+EK18_Niche8	18	stable	media
+EK18_Niche9	18	stable	media
+EK18_Niche10	18	stable	fibrous cap
+EK18_Niche11	18	stable	media
+EK18_Niche12	18	stable	necrotic core
+EK18_Niche13	18	stable	necrotic core
+EK18_Niche14	18	stable	necrotic core
+EK19_Niche1	19	unstable	media
+EK19_Niche2	19	unstable	media
+EK19_Niche3	19	unstable	transition
+EK19_Niche4	19	unstable	fibrous cap
+EK19_Niche5	19	unstable	necrotic core
+EK19_Niche6	19	unstable	transition
+EK19_Niche7	19	unstable	transition
+EK19_Niche8	19	unstable	transition
+EK19_Niche9	19	unstable	necrotic core
+EK19_Niche10	19	unstable	fibrous cap
+EK19_Niche11	19	unstable	media
+EK19_Niche12	19	unstable	media
+EK19_Niche13	19	unstable	necrotic core
+EK19_Niche14	19	unstable	necrotic core
+EK19_Niche15	19	unstable	necrotic core
+EK19_Niche16	19	unstable	fibrous cap
+EK19_Niche18	19	unstable	necrotic core
+EK19_Niche19	19	unstable	media
+EK20_Niche1	20	unstable	transition
+EK20_Niche2	20	unstable	transition
+EK20_Niche3	20	unstable	fibrous cap
+EK20_Niche4	20	unstable	transition
+EK20_Niche5	20	unstable	transition
+EK20_Niche6	20	unstable	fibrous cap
+EK20_Niche7	20	unstable	fibrous cap
+EK20_Niche8	20	unstable	media
+EK20_Niche9	20	unstable	transition
+EK20_Niche10	20	unstable	media
+EK20_Niche11	20	unstable	media
+EK20_Niche12	20	unstable	transition
+EK20_Niche13	20	unstable	transition
+EK20_Niche14	20	unstable	fibrous cap
+EK20_Niche15	20	unstable	necrotic core
+EK20_Niche16	20	unstable	media
+EK20_Niche17	20	unstable	fibrous cap
+EK20_Niche18	20	unstable	media
+EK20_Niche19	20	unstable	transition
+EK20_Niche20	20	unstable	necrotic core
+EK20_Niche21	20	unstable	necrotic core
+EK20_Niche22	20	unstable	transition
+EK20_Niche23	20	unstable	necrotic core
+EK20_Niche24	20	unstable	transition
+EK20_Niche25	20	unstable	media
+EK21_Niche1	21	stable	necrotic core
+EK21_Niche2	21	stable	media
+EK21_Niche3	21	stable	fibrous cap
+EK21_Niche4	21	stable	media
+EK21_Niche5	21	stable	necrotic core
+EK21_Niche6	21	stable	media
+EK21_Niche7	21	stable	fibrous cap
+EK21_Niche8	21	stable	necrotic core
+EK21_Niche9	21	stable	media
+EK21_Niche10	21	stable	media
+EK21_Niche11	21	stable	media
+EK21_Niche12	21	stable	necrotic core
+EK21_Niche13	21	stable	media
+EK21_Niche14	21	stable	media
+EK21_Niche15	21	stable	media
+EK21_Niche16	21	stable	fibrous cap
+EK21_Niche17	21	stable	necrotic core
+EK21_Niche18	21	stable	media
+EK21_Niche19	21	stable	necrotic core
+EK21_Niche20	21	stable	necrotic core
+EK21_Niche21	21	stable	media
+EK21_Niche22	21	stable	media
+EK21_Niche23	21	stable	media
+EK21_Niche24	21	stable	transition
+EK21_Niche25	21	stable	necrotic core
+EK21_Niche26	21	stable	necrotic core
+EK21_Niche27	21	stable	fibrous cap
+EK21_Niche28	21	stable	necrotic core
+EK22_Niche1	22	stable	necrotic core
+EK22_Niche2	22	stable	fibrous cap
+EK22_Niche3	22	stable	necrotic core
+EK22_Niche4	22	stable	media
+EK22_Niche5	22	stable	fibrous cap
+EK22_Niche6	22	stable	necrotic core
+EK22_Niche7	22	stable	transition
+EK22_Niche8	22	stable	fibrous cap
+EK22_Niche9	22	stable	transition
+EK22_Niche10	22	stable	necrotic core
+EK22_Niche11	22	stable	necrotic core
+EK22_Niche12	22	stable	necrotic core
+EK22_Niche13	22	stable	transition
+EK22_Niche14	22	stable	fibrous cap
+EK22_Niche15	22	stable	fibrous cap
+EK22_Niche16	22	stable	transition
+EK22_Niche17	22	stable	necrotic core
+EK22_Niche18	22	stable	necrotic core
+EK22_Niche19	22	stable	necrotic core
+EK22_Niche20	22	stable	transition
+EK22_Niche21	22	stable	transition
+EK22_Niche22	22	stable	media
+EK22_Niche23	22	stable	transition
+EK23_Niche1	23	stable	necrotic core
+EK23_Niche2	23	stable	necrotic core
+EK23_Niche3	23	stable	necrotic core
+EK23_Niche4	23	stable	necrotic core
+EK23_Niche5	23	stable	media
+EK23_Niche6	23	stable	necrotic core
+EK23_Niche7	23	stable	fibrous cap
+EK23_Niche8	23	stable	necrotic core
+EK23_Niche9	23	stable	media
+EK23_Niche10	23	stable	media
+EK23_Niche11	23	stable	media
+EK23_Niche12	23	stable	media
+EK23_Niche13	23	stable	fibrous cap
+EK23_Niche14	23	stable	media
+EK23_Niche15	23	stable	fibrous cap
+EK23_Niche16	23	stable	media
+EK23_Niche17	23	stable	fibrous cap
+EK23_Niche18	23	stable	media
+EK23_Niche19	23	stable	fibrous cap
+EK23_Niche20	23	stable	fibrous cap
+EK23_Niche21	23	stable	fibrous cap
+EK23_Niche22	23	stable	media
+EK23_Niche23	23	stable	fibrous cap
+EK23_Niche24	23	stable	media
+EK23_Niche25	23	stable	necrotic core
+EK23_Niche26	23	stable	necrotic core
+EK23_Niche27	23	stable	necrotic core
+EK23_Niche28	23	stable	fibrous cap
+EK24_Niche1	24	stable	necrotic core
+EK24_Niche2	24	stable	necrotic core
+EK24_Niche3	24	stable	necrotic core
+EK24_Niche4	24	stable	necrotic core
+EK24_Niche5	24	stable	necrotic core
+EK24_Niche6	24	stable	necrotic core
+EK24_Niche7	24	stable	necrotic core
+EK24_Niche8	24	stable	necrotic core
+EK24_Niche9	24	stable	transition
+EK24_Niche10	24	stable	transition
+EK24_Niche11	24	stable	necrotic core
+EK24_Niche12	24	stable	necrotic core
+EK24_Niche13	24	stable	necrotic core
+EK24_Niche14	24	stable	necrotic core
+EK24_Niche15	24	stable	fibrous cap
+EK24_Niche16	24	stable	media
+EK24_Niche17	24	stable	necrotic core
+EK24_Niche18	24	stable	media
+EK24_Niche19	24	stable	necrotic core
+EK24_Niche20	24	stable	necrotic core
+EK24_Niche21	24	stable	media
+EK24_Niche22	24	stable	necrotic core
+EK24_Niche23	24	stable	necrotic core
+EK24_Niche24	24	stable	media
+EK24_Niche25	24	stable	necrotic core
+EK24_Niche26	24	stable	transition
+EK24_Niche27	24	stable	necrotic core
+EK24_Niche28	24	stable	necrotic core
+EK24_Niche29	24	stable	fibrous cap
+EK24_Niche30	24	stable	necrotic core
+EK24_Niche31	24	stable	necrotic core
+EK24_Niche32	24	stable	necrotic core
+EK24_Niche33	24	stable	necrotic core
+EK24_Niche34	24	stable	necrotic core
+EK24_Niche35	24	stable	media
+EK24_Niche36	24	stable	necrotic core
+EK24_Niche37	24	stable	necrotic core
+EK24_Niche38	24	stable	media

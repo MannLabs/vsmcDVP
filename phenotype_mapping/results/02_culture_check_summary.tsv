@@ -1,0 +1,8 @@
+	value
+held_out_profiles	25.0
+correct	25.0
+balanced_accuracy	1.0
+permutations	200.0
+null_median	0.12
+null_max	0.36
+p	0.004975124378109453

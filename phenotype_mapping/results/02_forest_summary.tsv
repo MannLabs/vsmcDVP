@@ -1,0 +1,8 @@
+	value
+forests	10.0
+trees_per_forest	500.0
+median_tree_depth	4.0
+median_leaves_per_tree	5.0
+proteins_tried_per_split	68.0
+proteins_used_by_any_tree	2742.0
+proteins_available	4727.0
