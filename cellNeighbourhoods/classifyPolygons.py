@@ -125,7 +125,6 @@ class classifyPolygons:
                         s=0.2,
                         c=cc.glasbey[idx],
                         marker='o')
-        plt.savefig('XX_figure_clustered_kmeans.png', dpi=400)
         plt.close()
         
         # * 3. Inside each k mean cluster, define clusters based on density (hdbscan)

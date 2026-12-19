@@ -85,7 +85,7 @@ def main():
     with col1:
         st.markdown('### Cluster requirements')
         dict_params['n_clusters'] = int(st.number_input('Number of clusters.', 1, value=14))
-        temp_shapes_per_neigh = int(st.number_input('Number of shapes in each cluster.', 1, value=800))
+        temp_shapes_per_neigh = int(st.number_input('Number of shapes in each cluster.', 1, value=400))
         temp_rel_threshold = float(st.number_input('Relative range for number of shapes. (Percentage between 0 and 100)', 0.0, 100.0, value=10.0)) / 100
         
         dict_params['shapes_per_neigh'] = [int(temp_shapes_per_neigh - (temp_shapes_per_neigh * temp_rel_threshold)),

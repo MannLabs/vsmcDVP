@@ -122,10 +122,6 @@ def write_to_xml(df_data: 'pd.DataFrame', uploadedfile, fig):
         with open(uploaded_floc, "wb") as f:
             f.write(uploadedfile.getbuffer())
             
-        #! Get rid of this in the future!
-        dt = str(datetime.now().strftime('%Y%m%d-%H%M'))
-        with open(os.path.join('/home/asi/research/3_msomics/spatialproteomics/data/external/uploaded/', uploadedfile.name), "wb") as f:
-            f.write(uploadedfile.getbuffer())
 
         export_xml = writeXMLfile(uploaded_floc)
         zip_file_name = os.path.join(tempdir, 'results.zip')
