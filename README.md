@@ -16,7 +16,7 @@ This repository contains the code for the analysis of ACTA2+ neighborhoods in hu
 ## Data availability
 
 - **Mass spectrometry proteomics data:** [PRIDE PXD079843](https://www.ebi.ac.uk/pride/archive/projects/PXD079843)
-- **Image annotations (XML), immunofluorescence images and live-cell images:** [BioImage Archive S-BIAD3625](https://www.ebi.ac.uk/biostudies/bioimages/studies/S-BIAD3625)
+- **Image annotations (XML), immunofluorescence images:** [BioImage Archive S-BIAD3625](https://www.ebi.ac.uk/biostudies/bioimages/studies/S-BIAD3625)
 - **Processed matrices for the phenotype mapping:** [phenotype_mapping/data/](phenotype_mapping/data/)
 - **Example live-cell images:** [cell_imaging_assay/data/](cell_imaging_assay/data/)
 
