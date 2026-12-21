@@ -487,8 +487,6 @@ uv run ruff check .
 Routine tests inject known masks and do not download model weights. They verify
 exact centroid/area calculations, filtering, border handling, empty results,
 TIFF/CSV exports, overwrite protection, unsupported inputs, and failure reporting.
-The supplied-image inference results and visual review are documented in
-[docs/validation.md](docs/validation.md).
 
 Cellpose is distributed under GPL-3.0; consult its repository for model/data terms
 and the appropriate Cellpose-SAM citation when using these results in publications.
