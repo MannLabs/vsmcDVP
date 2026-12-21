@@ -1,7 +1,11 @@
 # Incucyte cell segmentation
 
 ## Quick start
-`uv run incucyte-cells analyze /home/ansi/datasets/Recovery_TNC_TGFb_PDGFBB_IL1b/ --overwrite`
+The settings used for the manuscript were:
+
+```bash
+uv run incucyte-cells analyze data/ --flow-threshold 0.5 --cellprob-threshold -1 --exclude-border
+```
 
 `incucyte_cells` detects individual cells in Incucyte RGB images and measures
 their whole-cell footprints. It uses pretrained
