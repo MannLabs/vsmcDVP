@@ -24,7 +24,7 @@ uv sync --python 3.12 --locked
 ```
 
 On Linux and Windows, this uv configuration installs CUDA 12.8 builds of PyTorch
-and torchvision with support for the RTX 5090 (Blackwell). Install a current NVIDIA
+and torchvision with CUDA 12.8 support. Install a current NVIDIA
 driver supporting CUDA 12.8 or later; a separate CUDA toolkit installation is not
 required. `uv sync --locked` also replaces CPU-only PyTorch in an existing project
 environment. On macOS it uses the standard PyTorch wheels; select `--device mps`
@@ -36,7 +36,7 @@ Verify GPU access before starting analysis:
 uv run python -c "import torch; assert torch.cuda.is_available(), 'CUDA is unavailable'; print(torch.__version__, torch.version.cuda, torch.cuda.get_device_name(0)); x = torch.ones(16, device='cuda'); print((x * x).sum().item())"
 ```
 
-This should print your RTX 5090 and complete a small GPU calculation. Alternatively,
+This should print your GPU and complete. Alternatively,
 install into an existing Python 3.11–3.13 environment with
 `python -m pip install -e .` and select CUDA 12.8 PyTorch wheels for that machine.
 
@@ -65,35 +65,6 @@ The script uses only Python's standard library.
 
 After organizing, analyze all prefix folders with
 `uv run incucyte-cells analyze data/`. Each image folder gets its own `Results/` subfolder.
-
-## Copy results while preserving folder paths
-
-Use the standalone script to collect all nested `Results/` folders into a separate
-location:
-
-```bash
-python3 copy_results.py /path/to/source /path/to/destination --dry-run
-python3 copy_results.py /path/to/source /path/to/destination
-```
-
-To skip masks and overlay folders at any depth inside each results folder:
-
-```bash
-python3 copy_results.py /path/to/source /path/to/destination --exclude masks overlay overlays
-```
-
-`--exclude` matches directory names case-insensitively and can be combined with
-`--dry-run`. Files with those names are still copied. Without `--exclude`, all
-contents are copied.
-
-For example, `source/experiment/sample/Results/cells.csv` is copied to
-`destination/experiment/sample/Results/cells.csv`. Matching is case-insensitive,
-and each matched folder is copied with all its contents, including empty folders.
-Only the ancestor paths needed for results are recreated; other source files are
-not copied. Source and destination must be separate, non-overlapping directory
-trees. Existing destination results folders cause an error before copying starts.
-Directory symlinks are skipped during discovery; symlinks inside results folders
-are preserved as links. The script uses only Python's standard library.
 
 ## Analyze the supplied images
 
