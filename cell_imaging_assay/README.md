@@ -11,8 +11,7 @@ uv run incucyte-cells analyze data/ --flow-threshold 0.5 --cellprob-threshold -1
 Tracking used the default settings. Example images of one well are included in
 `data/A/TNC_TGFb_PDGFBB_IL1b/`: four fields (`VID114_A1_1` to `VID114_A1_4`), each
 with 13 frames acquired every 5 minutes from 0 to 60 minutes (8-bit grayscale TIFF,
-1408 × 1040 pixels). All images of the study are available in the
-[BioImage Archive (S-BIAD3625)](https://www.ebi.ac.uk/biostudies/bioimages/studies/S-BIAD3625).
+1408 × 1040 pixels). 
 
 `incucyte_cells` detects individual cells in Incucyte RGB images and measures
 their whole-cell footprints. It uses pretrained
