@@ -1,11 +1,18 @@
-# Incucyte cell segmentation
+# Incucyte cell segmentation and tracking
 
 ## Quick start
+
 The settings used for the manuscript were:
 
 ```bash
 uv run incucyte-cells analyze data/ --flow-threshold 0.5 --cellprob-threshold -1 --exclude-border
 ```
+
+Tracking used the default settings. Example images of one well are included in
+`data/A/TNC_TGFb_PDGFBB_IL1b/`: four fields (`VID114_A1_1` to `VID114_A1_4`), each
+with 13 frames acquired every 5 minutes from 0 to 60 minutes (8-bit grayscale TIFF,
+1408 × 1040 pixels). All images of the study are available in the
+[BioImage Archive (S-BIAD3625)](https://www.ebi.ac.uk/biostudies/bioimages/studies/S-BIAD3625).
 
 `incucyte_cells` detects individual cells in Incucyte RGB images and measures
 their whole-cell footprints. It uses pretrained
@@ -36,7 +43,7 @@ Verify GPU access before starting analysis:
 uv run python -c "import torch; assert torch.cuda.is_available(), 'CUDA is unavailable'; print(torch.__version__, torch.version.cuda, torch.cuda.get_device_name(0)); x = torch.ones(16, device='cuda'); print((x * x).sum().item())"
 ```
 
-This should print your GPU and complete. Alternatively,
+This should print your GPU and complete a small GPU calculation. Alternatively,
 install into an existing Python 3.11–3.13 environment with
 `python -m pip install -e .` and select CUDA 12.8 PyTorch wheels for that machine.
 
@@ -49,8 +56,9 @@ checkpoint and pass `--model /path/to/cpsam_v2`; the Python equivalent is
 
 Use the standalone script to move files into subfolders named by the prefix
 before the `_00d00h00m` timestamp. For example,
-`data/VID186_A1_1_00d00h05m.tif` becomes
-`data/VID186_A1_1/VID186_A1_1_00d00h05m.tif`.
+`data/VID114_A1_1_00d00h05m.tif` becomes
+`data/VID114_A1_1/VID114_A1_1_00d00h05m.tif`. The example images in this repository
+are already organized in this way.
 
 ```bash
 python3 organize_files.py --dry-run
@@ -71,7 +79,7 @@ After organizing, analyze all prefix folders with
 Start with a single frame to inspect the segmentation:
 
 ```bash
-uv run incucyte-cells analyze data/VID186_A1_1_00d00h00m.tif
+uv run incucyte-cells analyze data/A/TNC_TGFb_PDGFBB_IL1b/VID114_A1_1/VID114_A1_1_00d00h00m.tif
 ```
 
 Then analyze all TIFFs in the folder and its nested subdirectories:
@@ -83,11 +91,13 @@ uv run incucyte-cells analyze data/ --overwrite
 Each directory containing TIFFs is analyzed separately. By default, result CSVs
 and `run.json` are written in a `Results/` subfolder inside that image directory;
 masks and overlays go in `Results/masks/` and `Results/overlays/`. For example,
-images in `data/VID124_A1_1/` produce results in `data/VID124_A1_1/Results/`.
+images in `data/A/TNC_TGFb_PDGFBB_IL1b/VID114_A1_1/` produce results in
+`data/A/TNC_TGFb_PDGFBB_IL1b/VID114_A1_1/Results/`.
 For a single TIFF, results go in `Results/` inside that TIFF's parent directory.
 Use `--output results/all` to
 choose a separate output root. Nested input paths are mirrored there: for example,
-`data/VID186_A1_1/` writes to `results/all/VID186_A1_1/`.
+`data/A/TNC_TGFb_PDGFBB_IL1b/VID114_A1_1/` writes to
+`results/all/A/TNC_TGFb_PDGFBB_IL1b/VID114_A1_1/`.
 
 Input can be one TIFF or a folder; folder discovery is recursive and accepts
 directory symlinks. Each physical directory is visited once, preventing loops
@@ -99,8 +109,7 @@ Discovery accepts
 Folders without TIFFs are skipped. Folder failures are logged and processing
 continues with other folders; any failure gives a nonzero exit status.
 Supported inputs are single-frame, 8-bit RGB or grayscale TIFFs. Reduced-resolution
-thumbnail pages are ignored, including the 1×1 thumbnails in the supplied VID124
-images. Grayscale values are copied into three channels for the model, preserving
+thumbnail pages, such as 1×1 thumbnails, are ignored. Grayscale values are copied into three channels for the model, preserving
 image dimensions and intensity (white-is-zero TIFFs are inverted for display).
 Multiple full-resolution frames, RGBA, and 16-bit raw images are rejected explicitly.
 
@@ -206,7 +215,7 @@ the new run may remain; `run.json` identifies the current run's successful outpu
 from incucyte_cells import AnalysisConfig, CellAnalyzer
 
 analyzer = CellAnalyzer(AnalysisConfig(device="cuda"))
-result = analyzer.analyze("data/VID186_A1_1_00d00h00m.tif")
+result = analyzer.analyze("data/A/TNC_TGFb_PDGFBB_IL1b/VID114_A1_1/VID114_A1_1_00d00h00m.tif")
 
 print(result.cells[["cell_id", "x", "y", "area_px"]])
 result.cells.to_csv("measurements.csv", index=False)
@@ -273,7 +282,7 @@ The step 3 overlay shows cells before area trimming. Its IDs are local to that
 view and may differ from the post-trim IDs in step 4 and `cells.csv`. The Python
 API exposes pre-trim masks and measurements through `result.pre_trim`.
 
-Review early and late frames from both fields, especially where cells touch,
+Review early and late frames from all fields, especially where cells touch,
 elongate, or become round. The model receives the RGB image or grayscale copied
 into RGB channels, so image
 appearance can still affect its predicted boundaries.
@@ -304,7 +313,7 @@ manual outlines; visual review alone cannot establish it.
 
 ## Track cells across the time course
 
-Filename `VID186_A1_1_00d00h05m.tif` means experiment `VID186`, vial `A1`,
+Filename `VID114_A1_1_00d00h05m.tif` means experiment `VID114`, vial `A1`,
 sampled camera field `1`, and elapsed time 0 days, 0 hours, 5 minutes. The
 tracker groups images by experiment/vial/sample and sorts by elapsed minutes,
 including hour and day rollovers. Different samples and vials never share tracks.
@@ -329,11 +338,11 @@ so the segmentation `cells.csv` is preserved. Tracking masks share the `masks/`
 subfolder with segmentation masks, using the distinct `.tracks.tif` suffix.
 Use `--overwrite` when replacing existing results.
 
-For an existing analysis, `incucyte-cells track data/VID124_A1_1/Results/` saves tracking
+For an existing analysis, `incucyte-cells track data/A/TNC_TGFb_PDGFBB_IL1b/VID114_A1_1/Results/` saves tracking
 exports in that `Results/` folder and uses `tracked_cells.csv`. With a separate `--output` directory,
 the tracked table is named `cells.csv` as before. `analyze --output results/run`
 puts tracking exports in each mirrored analysis folder's `tracking/`
-subdirectory (for example, `results/run/VID186_A1_1/tracking/`).
+subdirectory (for example, `results/run/A/TNC_TGFb_PDGFBB_IL1b/VID114_A1_1/tracking/`).
 
 Tracking requires filenames in the illustrated format. Use `analyze --no-track`
 for segmentation only, which also accepts other filenames. The explicit `--track`
@@ -378,8 +387,8 @@ If the TIFFs have moved, override those paths with a folder containing the
 original filenames:
 
 ```bash
-uv run incucyte-cells track data/VID124_A1_1/Results/ --overwrite \
-  --image-root /path/to/VID124_A1_1
+uv run incucyte-cells track data/A/TNC_TGFb_PDGFBB_IL1b/VID114_A1_1/Results/ --overwrite \
+  --image-root /path/to/VID114_A1_1
 ```
 
 The Python equivalent is `track_results(analysis_path, image_root=image_folder,
